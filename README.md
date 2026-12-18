@@ -1,3 +1,5 @@
+This is a team project.
+
 <div align="center">
 
 # 🌐 ORCA: Operational Risk & Cost Analytics
